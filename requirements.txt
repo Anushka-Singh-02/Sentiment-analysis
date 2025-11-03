@@ -1,0 +1,9 @@
+torch>=1.13
+transformers>=4.30
+datasets>=2.12
+scikit-learn
+numpy
+tqdm
+pandas
+evaluate
+sentencepiece
